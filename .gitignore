@@ -1,0 +1,19 @@
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+
+*.tmp
+*.temp
+
+node_modules/
+dist/
+build/
+
+.env
